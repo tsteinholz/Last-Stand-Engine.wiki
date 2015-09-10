@@ -46,15 +46,7 @@
 
 # Development in Visual Studio
 
-### Linux
-
-    todo
-
 ### Windows
-
-    todo
-
-### OSX
 
     todo
 
@@ -77,10 +69,6 @@
     todo
 
 ### Linux
-
-    todo
-
-### Windows
 
     todo
 

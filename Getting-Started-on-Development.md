@@ -1,36 +1,55 @@
-# General
-1. [Fork](https://help.github.com/articles/fork-a-repo/) the [Repo](https://github.com/LastStandStudio/Last-Stand-Engine) on [GitHub](https://github.com).
-2. [Clone]() *your* forked repo from either the...
-  * Terminal / Git Bash
-  * Github / Git GUI Application 
+# Dependencies
 
-This part depends on your Operating System, because it is time to pick an IDE to work in. 
-# [Clion](https://www.jetbrains.com/clion/)
-This is the prefered IDE of use because it is Cross-Platform and easy to import to. to import just click the local folder named "Last-Stand-Engine" which should be your GitHub fork repo. Then Click Import Sources and **DO NOT** Overwright the CMakeLists.txt. 
+### Linux
 
-# [Microsoft Visual Studio](https://www.visualstudio.com/) 
-(For Windows Users). You should still build with CMake. 
+### Windows
 
-# Text Editors!
-If you have cannot get your hands on Clion or Visual Studio then the best thing you can do is use either [Atom](https://atom.io/) or [Sublime Text](http://www.sublimetext.com/) and just compile with Terminal.
 
-## Building from Source
-**All of the *successful* building this far has been on Linux using CMake (generating Makefiles then compiled with g++).** Windows is almost ready to be built off of, and OSX is still an unreachable platform for the developers.
+* [SDL2]()
+* [SDL2 Image]()
+* [SDL2 Mixer]()
+* [SDL2 Net]()
+* [SDL2 TTF]()
+* [LUA]()
 
-Use this in Terminal(Unix) or Git-Bash(Win)
-```
-git clone https://github.com/LastStandStudio/Last-Stand-Engine
-cd Last-Stand-Engine
-mkdir Build
-cd Build
-cmake ..
-make
-./LastStandEngineDemo
-```
+### OSX
 
-or The One Line Wonder:
+# Development in Clion
 
-```
-git clone https://github.com/LastStandStudio/Last-Stand-Engine && cd Last-Stand-Engine && mkdir Build && cd Build && cmake .. && make && ./LastStandEngineDemo
-```
+### Linux
 
+### Windows
+
+1. Install Clion w/ your licence
+2. Install MinGw (preferably 64bit)
+3. Install Git
+4. Configure Clion to work with Git & MinGw
+5. Install your MinGw libraries
+6. Do a test build in Clion
+7. Get to work :+1: 
+
+### OSX
+
+# Development in Visual Studio
+
+### Linux
+
+### Windows
+
+### OSX
+
+# Development in Code::Blocks
+
+### Linux
+
+### Windows
+
+### OSX
+
+# Development from a Text Editor
+
+### Linux
+
+### Windows
+
+### OSX

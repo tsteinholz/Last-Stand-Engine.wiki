@@ -66,8 +66,6 @@
 
 # Development from a Text Editor
 
-    todo
-
 ### Linux
 
     todo

@@ -2,6 +2,14 @@
 
 ### Linux
 
+**Debian/Ubuntu:**
+
+    sudo apt-get install .... 
+
+**Arch Linux:**
+
+    sudo pacman -S .... 
+
 ### Windows
 
 
@@ -14,9 +22,13 @@
 
 ### OSX
 
+    todo
+
 # Development in Clion
 
 ### Linux
+
+    todo
 
 ### Windows
 
@@ -30,26 +42,48 @@
 
 ### OSX
 
+    todo
+
 # Development in Visual Studio
 
 ### Linux
 
+    todo
+
 ### Windows
 
+    todo
+
 ### OSX
+
+    todo
 
 # Development in Code::Blocks
 
 ### Linux
 
+    todo
+
 ### Windows
 
+    todo
+
 ### OSX
+
+    todo
 
 # Development from a Text Editor
 
+    todo
+
 ### Linux
+
+    todo
 
 ### Windows
 
+    todo
+
 ### OSX
+
+    todo

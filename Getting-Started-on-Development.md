@@ -1,6 +1,6 @@
 # Dependencies
 
-Check out our [Building From Sources]() Wiki Page to see what dependencies you need for development.
+Check out our [Building From Sources](https://github.com/LastStandStudio/Last-Stand-Engine/wiki/Building-From-Source) Wiki Page to see what dependencies you need for development.
 
 # Development in Clion
 

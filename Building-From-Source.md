@@ -1,4 +1,4 @@
-FYI: You can change out which compiler you use (I guess, if you need to) but all the dependencies are always necessary for the source code.
+FYI: You can change which compiler you use (I guess, if you need to) but all the dependencies are always necessary for the source code.
 
 # Linux
 

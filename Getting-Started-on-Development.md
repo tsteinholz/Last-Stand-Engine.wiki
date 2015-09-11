@@ -1,28 +1,6 @@
 # Dependencies
 
-### Linux
-
-**Debian/Ubuntu:**
-
-    sudo apt-get install .... 
-
-**Arch Linux:**
-
-    sudo pacman -S .... 
-
-### Windows
-
-
-* [SDL2]()
-* [SDL2 Image]()
-* [SDL2 Mixer]()
-* [SDL2 Net]()
-* [SDL2 TTF]()
-* [LUA]()
-
-### OSX
-
-    todo
+Check out our [Building From Sources]() Wiki Page to see what dependencies you need for development.
 
 # Development in Clion
 

@@ -1,4 +1,4 @@
-WARNING: These are not the only possible environments you can have, but they are recommended.
+FYI: You can change out which compiler you use (I guess if you need to) but all the dependencies are always necessary.
 
 # Linux
 

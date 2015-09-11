@@ -2,13 +2,35 @@ WARNING: These are not the only possible environments you can have, but they are
 
 # Linux
 
+**Compiler:**
+
+* G++
+
+Ubuntu:
+
+    sudo apt-get install ...
+
+Arch Linux:
+
+    sudo pacman -S ...
+
+**Dependencies:**
+
+Ubuntu:
+
+    sudo apt-get install ...
+
+Arch Linux:
+
+    sudo pacman -S ...
+
 # Windows
 
-Compiler:
+**Compiler:**
 
 * [MinGw 64 bit](http://sourceforge.net/projects/mingw-w64/)
 
-Dependencies:
+**Dependencies:**
 
 * [SDL2](https://www.libsdl.org/release/SDL2-devel-2.0.3-mingw.tar.gz)
 * [SDL2 Image](https://www.libsdl.org/projects/SDL_image/release/SDL2_image-devel-2.0.0-mingw.tar.gz)

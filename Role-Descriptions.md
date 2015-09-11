@@ -1,5 +1,3 @@
-# WIP
-
 ## Lead Developer
 - Project Managment
 - Assigns/Re-Assigns sub projects
